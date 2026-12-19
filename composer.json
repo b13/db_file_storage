@@ -3,7 +3,12 @@
     "type": "typo3-cms-extension",
     "description": "Store uploaded files directly in the TYPO3 database. A tiny, injectable service usable from Extbase and any PSR-15 / ActionController.",
     "license": "GPL-2.0-or-later",
-    "homepage": "https://b13.com",
+    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=db-file-storage",
+    "support": {
+        "docs": "https://github.com/b13/db_file_storage#readme",
+        "source": "https://github.com/b13/db_file_storage",
+        "issues": "https://github.com/b13/db_file_storage/issues"
+    },
     "keywords": ["TYPO3 CMS", "file", "storage", "database", "upload"],
     "require": {
         "php": "^8.2",
