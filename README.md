@@ -165,4 +165,4 @@ ddev start          # installs TYPO3, creates tables, ready to use
 
 ## Credits
 
-This extension was created by Jochen Roth in 2025 for [b13 GmbH, Stuttgart](https://b13.com).
+This extension was created by Jochen Roth in 2025 for [b13 GmbH, Stuttgart](https://b13.com?utm_source=readme&utm_medium=referral&utm_campaign=db-file-storage).
